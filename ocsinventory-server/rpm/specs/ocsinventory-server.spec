@@ -1,6 +1,6 @@
 %define debug_package %{nil}
 %define name ocsinventory-server
-%define version 3.0.0
+%define version 3.1.0
 %define release 1
 %define buildroot %(mktemp -ud %{_tmppath}/%{name}-%{version}-%{release}-XXXXXX)
 
@@ -38,6 +38,9 @@ rm -rf %{buildroot}
 %doc %{_docdir}/%{name}/README
 
 %changelog
+* Fri Dec 04 2026 OCS Inventory Release Bot <ci@ocsinventory-ng.org> - 3.1.0-1
+- Release 3.1.0.
+
 * Mon Oct 12 2026 OCS Inventory Release Bot <ci@ocsinventory-ng.org> - 3.0.0-1
 - Release 3.0.0.
 
