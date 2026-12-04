@@ -1,6 +1,6 @@
 %define debug_package %{nil}
 %define name ocsinventory-snmp-scanner
-%define version 3.0.0
+%define version 3.1.0
 %define release 1
 %define buildroot %(mktemp -ud %{_tmppath}/%{name}-%{version}-%{release}-XXXXXX)
 %{!?_unitdir: %define _unitdir /usr/lib/systemd/system}
@@ -131,5 +131,8 @@ if [ "$1" = "0" ]; then
 fi
 
 %changelog
+* Fri Dec 04 2026 OCS Inventory Release Bot <ci@ocsinventory-ng.org> - 3.1.0-1
+- Release 3.1.0.
+
 * Fri Sep 18 2026 Léa Droguet <lea.droguet@factorfx.com> - 3.0.0-1
 - Initial RPM
